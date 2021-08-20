@@ -9,8 +9,10 @@ On macOS, autocomplete is bound to either **Control-Space** or
 
 ## Example
 
-Type "Powers" and invoke autocomplete to insert information about
-[T1059.001 PowerShell](https://attack.mitre.org/techniques/T1059/001).
+Type "Deobfusc" and invoke autocomplete to insert information about
+[T1140 Deobfuscate/Decode Files or Information](https://attack.mitre.org/techniques/T1140).
+
+[[https://github.com/redcanaryco/vscode-attack/blob/main/images/autocomplete.gif|alt=autocomplete]]
 
 ## Configuration
 
