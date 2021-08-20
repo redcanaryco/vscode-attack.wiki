@@ -13,11 +13,13 @@ link.
 
 ## Example
 
-Highlight "PowerShell" and insert a link to produce the following text:
+Highlight "Obfuscated Files or Information" and insert a link to produce the following text:
 
 ```markdown
-[PowerShell](https://attack.mitre.org/techniques/T1059/001)
+[Obfuscated Files or Information](https://attack.mitre.org/techniques/T1027)
 ```
+
+[[https://github.com/redcanaryco/vscode-attack/blob/main/images/insertlink.gif|alt=insert_link]]
 
 ## Configuration
 
