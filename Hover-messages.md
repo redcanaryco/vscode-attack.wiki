@@ -4,6 +4,12 @@ Display tooltips with information about a given MITRE ATT&CK® ID.
 
 Hover over an ATT&CK ID to display a tooltip with information about that ID.
 
+## Example
+
+Place the mouse cursor over a technique ID.
+
+[[https://github.com/redcanaryco/vscode-attack/blob/main/images/hover.gif|alt=hover]]
+
 ## Configuration
 
 To change the format of the tooltip:
