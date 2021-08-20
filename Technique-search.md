@@ -9,5 +9,7 @@ If a search returns results, VSCode-ATT&CK displays them in separate editors.
 
 ## Example
 
-Search for the keyword "certutils" to open an editor with information about
-[T1140 Deobfuscate/Decode Files or Information](https://attack.mitre.org/techniques/T1140).
+Search for the keyword "PowerS" to open an editor with information about
+[T1059.001 PowerShell](https://attack.mitre.org/techniques/T1059/001) and [T1546.013 PowerShell Profile](https://attack.mitre.org/techniques/T1546/013).
+
+[[https://github.com/redcanaryco/vscode-attack/blob/main/images/search.gif|alt=search]]
